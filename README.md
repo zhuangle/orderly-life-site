@@ -1,26 +1,19 @@
-# 有序生活 · 官方站点
+# 有序生活 · 官网
 
-用于介绍和发布「有序生活」应用的独立静态站点。
+介绍有序生活的产品理念、生活场景、数据方式与公开发布状态。
 
-- 应用源码：https://github.com/zhuangle/orderly-life
-- 应用版本与安装包：https://github.com/zhuangle/orderly-life/releases
-- 站点预期地址：https://zhuangle.github.io/orderly-life-site/
+- 公开官网：https://zhuangle.github.io/orderly-life-site/
+- 内容与设计规划：[docs/site-plan.md](docs/site-plan.md)
+- 页面源文件：`dist/index.html`、`dist/styles.css`、`dist/app.js`
 
-## GitHub Pages
+## 预览与维护
 
-使用仓库根目录的原生 HTML/CSS，无需 Node.js、依赖安装或构建。
-`.github/workflows/pages.yml` 在 main 更新时上传静态页面并部署至 GitHub Pages。
-仓库 Settings → Pages → Source 应选择 GitHub Actions。
+无依赖、无构建步骤。可直接打开 `dist/index.html`，或在本目录运行 `python -m http.server 4173` 后访问 `/dist/`。
+GitHub Actions 将 `dist/` 部署至 GitHub Pages；Sites 使用 `.openai/hosting.json` 中的同一目录。
+修改后只做必要检查，完整批次提交并推送 main。
 
-本地可直接打开 `index.html` 预览。修改后提交并推送 main，Actions 成功后更新站点。
-Pages 为公开静态托管，不存放密钥、个人数据或应用数据库。
+## 应用发布
 
-## 内容规划
-
-- 应用介绍：生活管理与生活档案的产品定位。
-- 功能介绍：仅展示已确认且可用的功能，开发计划明确标注。
-- 下载：链接应用仓库 Releases，安装包继续由应用仓库维护。
-- 版本记录：以应用 Releases 为准，避免维护两份不一致的记录。
-- 使用说明和隐私说明：确认内容后补充。
-
-当前页面为初始介绍页，暂不展示未确认的版本号、截图和平台支持承诺。
+应用源码仓库目前为私有，不作为公开下载入口。当前暂无公开安装包。
+后续通过本公开仓库的 Releases 分发版本及安装包，并同步更新官网中的下载状态。
+公开网站只放产品资料和正式分发文件，不放凭据、私有源码或个人生活数据。
