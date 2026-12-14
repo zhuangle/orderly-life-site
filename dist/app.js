@@ -25,3 +25,6 @@ tabs.forEach((tab,index) => {
   if (next !== undefined) { event.preventDefault(); selectScene(tabs[next]); tabs[next].focus(); }
  });
 });
+
+// Progressive enhancement: reveal working controls only after listeners exist.
+document.querySelector('[data-interactive]').classList.add('is-ready');

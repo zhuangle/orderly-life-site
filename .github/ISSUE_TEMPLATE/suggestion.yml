@@ -1,0 +1,17 @@
+name: 产品建议
+description: 分享希望有序生活解决的生活问题
+title: "[产品建议] "
+body:
+  - type: markdown
+    attributes:
+      value: "欢迎描述生活场景，不需要提供个人数据。建议不代表功能或发布日期承诺。"
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 遇到的生活场景与问题
+    validations:
+      required: true
+  - type: textarea
+    id: expectation
+    attributes:
+      label: 你希望如何改善？

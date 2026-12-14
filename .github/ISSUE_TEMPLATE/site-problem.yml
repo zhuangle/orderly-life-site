@@ -1,0 +1,19 @@
+name: 站点问题
+description: 报告官网显示、链接或文字问题
+title: "[站点问题] "
+body:
+  - type: markdown
+    attributes:
+      value: "请勿提交真实账单、日记、密码或同步凭据。截图前请遮挡个人信息。"
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题与复现步骤
+      description: 哪个页面、进行了什么操作、期望看到什么？
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 设备与浏览器
+      placeholder: 例如 Android / Chrome，或 Windows / Edge
